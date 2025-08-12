@@ -16,7 +16,7 @@ jobs:
       issues: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Write GH context to log
         env:
           GITHUB_CONTEXT: ${{ toJSON(github) }}
@@ -108,7 +108,7 @@ jobs:
               auto_init: false,
             })
 
-      -  uses: actions/checkout@v4
+      -  uses: actions/checkout@v5
          with:
           token: ${{ steps.app-token.outputs.token }}
       - name: Push the upstream locally
